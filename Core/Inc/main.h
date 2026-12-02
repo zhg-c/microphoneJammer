@@ -65,10 +65,12 @@ void Error_Handler(void);
 #define RF_RX_GPIO_Port GPIOA
 #define VCC_ADC_Pin GPIO_PIN_4
 #define VCC_ADC_GPIO_Port GPIOA
+#define VSPK_EN_Pin GPIO_PIN_5
+#define VSPK_EN_GPIO_Port GPIOA
 #define PWM3_Pin GPIO_PIN_6
 #define PWM3_GPIO_Port GPIOA
-#define PWM_SW_Pin GPIO_PIN_7
-#define PWM_SW_GPIO_Port GPIOA
+#define DRV_VDD_EN_Pin GPIO_PIN_0
+#define DRV_VDD_EN_GPIO_Port GPIOB
 #define HIGH_LED_Pin GPIO_PIN_12
 #define HIGH_LED_GPIO_Port GPIOB
 #define PWR_LOW_LED_Pin GPIO_PIN_13
